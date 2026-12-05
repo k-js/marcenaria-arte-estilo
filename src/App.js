@@ -1,24 +1,31 @@
-
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Produtos from "./pages/Produtos";
-import Contato from "./pages/Contato";
-import Navbar from "./components/Navbar";
-import "./styles/styles.css";
-import Footer from './components/Footer';
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Ambientes from "./components/Ambientes";
+import Explorador from "./components/Explorador";
+import Comercial from "./components/Comercial";
+import Inspiracoes from "./components/Inspiracoes";
+import ChamadaFinal from "./components/ChamadaFinal";
+import Footer from "./components/Footer";
+import "./styles/site.css";
 
 function App() {
   return (
-    <Router>
-      <Navbar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/servicos" element={<Produtos />} />
-        <Route path="/contato" element={<Contato />} />
-      </Routes>
-      <Footer/>
-    </Router>
+    <>
+      <a className="pular" href="#conteudo">
+        Pular para o conteúdo
+      </a>
+      <Header />
+      <main id="conteudo">
+        <Hero />
+        <Ambientes />
+        <Explorador />
+        <Comercial />
+        <Inspiracoes />
+        <ChamadaFinal />
+      </main>
+      <Footer />
+    </>
   );
 }
 
